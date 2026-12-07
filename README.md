@@ -4,7 +4,7 @@
 
 ChatLock blocks the Enter key while League of Legends is the active window, so the chat box never opens. It's for players who keep typing things in chat they regret, and who already know that muting everyone doesn't fix it.
 
-[العربي تحت ⬇](#العربي)
+[العربي تحت ⬇](#العربي) · [☕ Support ChatLock](https://streamlabs.com/naruto_1v9/tip)
 
 ---
 
@@ -117,7 +117,13 @@ ChatLock بيقفل زرار Enter وإنت جوه League of Legends، فخان�
 
 **ملحوظة:** رسايل صحابك من الكلاينت مش هتتبعت بـ Enter برضه، فاتكلموا على ديسكورد.
 
+**الدعم:** ChatLock مجاني وهيفضل مجاني. لو ساعدك وحابب تدعمه، تقدر من هنا: [☕ ادعم ChatLock](https://streamlabs.com/naruto_1v9/tip)
+
 ---
+
+## Support
+
+ChatLock is free and will stay free. If it helped you and you want to say thanks, you can [☕ support it here](https://streamlabs.com/naruto_1v9/tip).
 
 ## License
 
