@@ -1,0 +1,4 @@
+# Keep Windows line endings exactly as committed (CRLF) for Windows scripts
+*.bat -text
+*.ps1 -text
+*.ahk -text
